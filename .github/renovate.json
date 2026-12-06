@@ -10,5 +10,14 @@
   ],
   "lockFileMaintenance": {
     "enabled": true
-  }
+  },
+  "packageRules": [
+    {
+      "description": "Ignore all Python version updates",
+      "matchPackageNames": [
+        "python"
+      ],
+      "enabled": false
+    }
+  ]
 }
