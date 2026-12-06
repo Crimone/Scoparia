@@ -410,11 +410,11 @@ class ScopariaCore:
             logger.warning("Notification for %s has no posts", user_info.username)
             return
 
-        apobj = apprise.Apprise(user_info.apprise_urls)  # type: ignore[arg-type]
+        apobj = apprise.Apprise(user_info.apprise_urls)
 
         # Send notification to each service with appropriate format
         try:
-            for server in apobj.servers:
+            for server in apobj:
                 if not isinstance(server, apprise.NotifyBase):
                     continue
 
